@@ -30,7 +30,7 @@ Aplicação web para consulta de CEPs utilizando a API ViaCEP. Desenvolvida com 
 
 1. Clone o repositório:
 ```bash
-git clone <https://github.com/andre-arcanjo/Busca-CEP>
+git clone https://github.com/andre-arcanjo/Busca-CEP.git
 cd exercicio-cep
 ```
 
